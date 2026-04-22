@@ -1,0 +1,6 @@
+{
+  "name": "Neon Rhythm",
+  "description": "A synthwave-inspired music player and snake game combined with a high-energy neon aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Music Player", "Arcade Games"]
+}
